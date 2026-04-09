@@ -1,0 +1,193 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    background-color: black;
+    color: white;
+}
+.container{
+    display: flex;
+    gap: 1%;
+    margin: 3%;
+     margin-top: +10%;
+}
+.p{
+    display: flex;
+    gap: 2.5%;
+}
+.A{
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-size: 230%;
+    font-weight: 500; 
+    color: white;
+}
+.media{
+      font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-size: 150%;
+    font-weight: 500;
+    color: white;
+}
+.pi{
+     color: white;
+}
+.fa-solid{
+      padding: 6px;
+      border-radius: 12px;
+      color: white;
+      background-color: black;
+}
+.button{
+      padding: 1.8%;
+      background-color: rgba(211, 233, 122, 1);
+      border: none;
+      border-radius: 25px;
+}
+.fa-brands{
+       
+       padding: 1.9%;
+       border-radius: 22px;
+       color: rgba(211, 233, 122, 1); 
+       background-color: gray;
+}
+img{
+    width: 55%;
+    margin-left: 20%;
+}
+.mes{
+     font-family: "Poppins", sans-serif;
+    font-style: normal;
+}
+.je{
+     color: gainsboro;
+}
+.grand{
+    margin: 7%;
+    display: flex;
+    gap: 7%;
+}
+.moyen{
+      display: flex;
+      gap: 6%;
+}
+.petit{
+    display: flex;
+      gap: 6%;
+}
+.a{
+    padding:3% 5%;
+    border: 0.5px solid gray;
+    border-radius:22px;
+}
+.b{
+     padding:3% 5%;
+    border: 0.5px solid gray;
+    border-radius:22px;
+}
+.hr {
+  border: none;
+  border : px dashed gray; 
+}
+
+
+.geant{
+    margin: 7%;
+    display: flex;
+    gap: 8.5%;
+}
+.m{
+    display: flex;
+    gap: 30%;
+}
+.nov{
+    color: gainsboro;
+}
+.li{
+    display: flex;
+    gap: 35%;
+}
+.da{
+    color: khaki;
+}
+.souley{
+      margin: 6%;
+      display: flex;
+      gap: 5%;
+}
+.EN{
+      font-family: "Poppins", sans-serif;
+    font-style: normal;
+      font-size: 290%;
+}
+.type{
+    
+    padding: 8% 5%;
+    background-color: gray;
+    width: 270%;
+}
+.message{
+    padding: 22% ;
+    width: 230% ;
+}
+.but{
+    position: relative;
+    top: 15%;
+     padding: 8% 2%;
+     width:72% ;
+     border-radius: 20px;
+     font-size: 110%;
+     font-weight: 300;
+     background-color: rgba(211, 233, 122, 1);
+}
+.Diallo{
+       position: relative;
+       top: 60%;
+}
+.icone{
+      gap: 9%;
+      font-size: 150%;
+      border: none;
+      color: none;
+}
+@media (max-width:700px){
+.container{
+      display: flex;
+      flex-direction: column;
+}
+.grand{
+    display: flex;
+    flex-direction: column;
+}
+.geant{
+    display: flex;
+    flex-direction: column;
+}
+.souley{
+    display: flex;
+    flex-direction: column;
+}
+.type{
+    
+    padding: 8% 5%;
+    background-color: gray;
+    width: 80%;
+} 
+.message{
+       padding: 22% ;
+    width: 60%;
+}
+.but{
+    width: 30%;
+    padding: 5% 2%; 
+    background-color: blue;
+}
+.A,.mes,.EN{
+    color: rgba(211, 233, 122, 1);
+}
+.a,.b{
+    background-color: royalblue;
+}
+
+}
